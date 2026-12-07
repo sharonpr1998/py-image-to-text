@@ -1,0 +1,9 @@
+[project]
+name = "image-text"
+version = "0.1.0"
+requires-python = ">=3.8"
+dependencies = [
+    "opencv-python>=5.1.0.95",
+    "pillow>=10.4.0",
+    "pytesseract>=0.3.13",
+]
